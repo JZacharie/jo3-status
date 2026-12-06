@@ -468,11 +468,11 @@
         <div class="stats-grid">
             <div class="stat-card" onclick="quickFilter('ALL')">
                 <div class="label">Total Applications</div>
-                <div class="value" style="color: #6366f1;">277</div>
+                <div class="value" style="color: #6366f1;">278</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Active')">
                 <div class="label">Actives (ArgoCD)</div>
-                <div class="value" style="color: #10b981;">206</div>
+                <div class="value" style="color: #10b981;">207</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Updates')">
                 <div class="label">Sonde Mises à Jour</div>
@@ -4662,6 +4662,27 @@
     "path": "Applications/ai/jev.yaml",
     "ingress_url": "https://jev.p.zacharie.org",
     "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/brain.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
+    "name": "firecrawl",
+    "project": "ai",
+    "namespace": "firecrawl",
+    "chart": "values/ai/firecrawl/manifests",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/ai/firecrawl.yaml",
+    "ingress_url": "",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/firecrawl.png",
     "status": "Active",
     "badge_class": "badge-active",
     "gitleaks_count": 0,
