@@ -468,11 +468,11 @@
         <div class="stats-grid">
             <div class="stat-card" onclick="quickFilter('ALL')">
                 <div class="label">Total Applications</div>
-                <div class="value" style="color: #6366f1;">282</div>
+                <div class="value" style="color: #6366f1;">283</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Active')">
                 <div class="label">Actives (ArgoCD)</div>
-                <div class="value" style="color: #10b981;">211</div>
+                <div class="value" style="color: #10b981;">212</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Updates')">
                 <div class="label">Sonde Mises à Jour</div>
@@ -890,6 +890,27 @@
     "probe": {
       "current": "ersion-1.27.1",
       "latest": "ersion-1.27.1",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
+    "name": "math",
+    "project": "productivity",
+    "namespace": "math",
+    "chart": "values/productivity/math/manifests",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/productivity/math.yaml",
+    "ingress_url": "https://math.p.zacharie.org",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/math.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
       "status": "UP_TO_DATE"
     },
     "arch": "amd64 (K8s)"
