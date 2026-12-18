@@ -468,11 +468,11 @@
         <div class="stats-grid">
             <div class="stat-card" onclick="quickFilter('ALL')">
                 <div class="label">Total Applications</div>
-                <div class="value" style="color: #6366f1;">298</div>
+                <div class="value" style="color: #6366f1;">300</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Active')">
                 <div class="label">Actives (ArgoCD)</div>
-                <div class="value" style="color: #10b981;">227</div>
+                <div class="value" style="color: #10b981;">229</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Updates')">
                 <div class="label">Sonde Mises à Jour</div>
@@ -3583,6 +3583,27 @@
     "arch": "amd64 (K8s)"
   },
   {
+    "name": "rathole",
+    "project": "infrastructure",
+    "namespace": "rathole",
+    "chart": "values/infrastructure/rathole/manifests",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/infrastructure/rathole.yaml",
+    "ingress_url": "",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/rathole.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
     "name": "nmap",
     "project": "infrastructure",
     "namespace": "devsecops",
@@ -3990,6 +4011,27 @@
     "path": "Applications/infrastructure/mcp-suite.yaml",
     "ingress_url": "https://buzz-mcp.p.zacharie.org",
     "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/mcp-suite.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
+    "name": "ferron",
+    "project": "infrastructure",
+    "namespace": "ferron",
+    "chart": "values/infrastructure/ferron/manifests",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/infrastructure/ferron.yaml",
+    "ingress_url": "",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/ferron.png",
     "status": "Active",
     "badge_class": "badge-active",
     "gitleaks_count": 0,
