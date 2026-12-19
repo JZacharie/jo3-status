@@ -468,11 +468,11 @@
         <div class="stats-grid">
             <div class="stat-card" onclick="quickFilter('ALL')">
                 <div class="label">Total Applications</div>
-                <div class="value" style="color: #6366f1;">301</div>
+                <div class="value" style="color: #6366f1;">302</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Active')">
                 <div class="label">Actives (ArgoCD)</div>
-                <div class="value" style="color: #10b981;">229</div>
+                <div class="value" style="color: #10b981;">230</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Updates')">
                 <div class="label">Sonde Mises à Jour</div>
@@ -5019,6 +5019,27 @@
     "path": "Applications/dev-tools/arc-controller.yaml",
     "ingress_url": "",
     "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/arc-controller.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
+    "name": "k6-amaraki-pylos",
+    "project": "dev-tools",
+    "namespace": "k6-operator",
+    "chart": "charts/k6-loadtest",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/dev-tools/k6-amaraki-pylos.yaml",
+    "ingress_url": "",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/k6-amaraki-pylos.png",
     "status": "Active",
     "badge_class": "badge-active",
     "gitleaks_count": 0,
