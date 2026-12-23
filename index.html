@@ -468,11 +468,11 @@
         <div class="stats-grid">
             <div class="stat-card" onclick="quickFilter('ALL')">
                 <div class="label">Total Applications</div>
-                <div class="value" style="color: #6366f1;">307</div>
+                <div class="value" style="color: #6366f1;">311</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Active')">
                 <div class="label">Actives (ArgoCD)</div>
-                <div class="value" style="color: #10b981;">234</div>
+                <div class="value" style="color: #10b981;">238</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Updates')">
                 <div class="label">Sonde Mises à Jour</div>
@@ -4423,6 +4423,48 @@
     "arch": "amd64 (K8s)"
   },
   {
+    "name": "k6-synthetic-productivity",
+    "project": "dev-tools",
+    "namespace": "k6-operator",
+    "chart": "charts/k6-loadtest",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/dev-tools/k6-synthetic-productivity.yaml",
+    "ingress_url": "",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/k6-synthetic-productivity.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
+    "name": "pg-prd-synthetic-canary",
+    "project": "dev-tools",
+    "namespace": "k6-operator",
+    "chart": "values/observability/k6-synthetics/manifests",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/dev-tools/pg-prd-synthetic-canary.yaml",
+    "ingress_url": "",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/pg-synthetic-canary.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
     "name": "static-web-server",
     "project": "dev-tools",
     "namespace": "static-web-server",
@@ -4738,6 +4780,27 @@
     "arch": "amd64 (K8s)"
   },
   {
+    "name": "k6-synthetic-tier0",
+    "project": "dev-tools",
+    "namespace": "k6-operator",
+    "chart": "charts/k6-loadtest",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/dev-tools/k6-synthetic-tier0.yaml",
+    "ingress_url": "",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/k6-synthetic-tier0.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
     "name": "elara",
     "project": "dev-tools",
     "namespace": "dev-tools",
@@ -4817,6 +4880,27 @@
     "probe": {
       "current": "26.1.4",
       "latest": "26.1.4",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
+    "name": "k6-synthetic-ai",
+    "project": "dev-tools",
+    "namespace": "k6-operator",
+    "chart": "charts/k6-loadtest",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/dev-tools/k6-synthetic-ai.yaml",
+    "ingress_url": "",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/k6-synthetic-ai.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
       "status": "UP_TO_DATE"
     },
     "arch": "amd64 (K8s)"
