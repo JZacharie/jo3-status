@@ -468,11 +468,11 @@
         <div class="stats-grid">
             <div class="stat-card" onclick="quickFilter('ALL')">
                 <div class="label">Total Applications</div>
-                <div class="value" style="color: #6366f1;">312</div>
+                <div class="value" style="color: #6366f1;">313</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Active')">
                 <div class="label">Actives (ArgoCD)</div>
-                <div class="value" style="color: #10b981;">239</div>
+                <div class="value" style="color: #10b981;">240</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Updates')">
                 <div class="label">Sonde Mises à Jour</div>
@@ -5019,6 +5019,27 @@
     "path": "Applications/ai/docling.yaml",
     "ingress_url": "https://docling-active.p.zacharie.org",
     "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/docling.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
+    "name": "freellmapi",
+    "project": "ai",
+    "namespace": "freellmapi",
+    "chart": "values/ai/freellmapi/manifests",
+    "repo": "git@github.com:JZacharie/jo3.git",
+    "path": "Applications/ai/freellmapi.yaml",
+    "ingress_url": "https://freellmapi.p.zacharie.org",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/freellmapi.png",
     "status": "Active",
     "badge_class": "badge-active",
     "gitleaks_count": 0,
