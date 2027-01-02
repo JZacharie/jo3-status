@@ -468,11 +468,11 @@
         <div class="stats-grid">
             <div class="stat-card" onclick="quickFilter('ALL')">
                 <div class="label">Total Applications</div>
-                <div class="value" style="color: #6366f1;">318</div>
+                <div class="value" style="color: #6366f1;">319</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Active')">
                 <div class="label">Actives (ArgoCD)</div>
-                <div class="value" style="color: #10b981;">245</div>
+                <div class="value" style="color: #10b981;">246</div>
             </div>
             <div class="stat-card" onclick="quickFilter('Updates')">
                 <div class="label">Sonde Mises à Jour</div>
@@ -2709,6 +2709,27 @@
     "path": "Applications/home/code-route.yaml",
     "ingress_url": "https://code-route.p.zacharie.org",
     "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/code-route.png",
+    "status": "Active",
+    "badge_class": "badge-active",
+    "gitleaks_count": 0,
+    "image": "",
+    "tag": "",
+    "probe": {
+      "current": "latest",
+      "latest": "latest",
+      "status": "UP_TO_DATE"
+    },
+    "arch": "amd64 (K8s)"
+  },
+  {
+    "name": "merach-rower",
+    "project": "home",
+    "namespace": "merach-rower",
+    "chart": "charts/merach-rower",
+    "repo": "https://github.com/JZacharie/jo3.git",
+    "path": "Applications/home/merach-rower.yaml",
+    "ingress_url": "",
+    "icon_url": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/merach-rower.png",
     "status": "Active",
     "badge_class": "badge-active",
     "gitleaks_count": 0,
